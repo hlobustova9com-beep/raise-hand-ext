@@ -2,5 +2,12 @@
   "name": "Raise Hand",
   "version": "1.0.0",
   "manifest_version": 1,
-  "background_url": "./"
+  "background_url": "https://hlobustova9com-beep.github.io/raise-hand-ext/index.html",
+  "action": {
+    "title": "Поднять руку",
+    "icon": "https://hlobustova9com-beep.github.io/raise-hand-ext/raise-hand.svg",
+    "popover": "https://hlobustova9com-beep.github.io/raise-hand-ext/popover.html",
+    "height": 240,
+    "width": 300
+  }
 }
